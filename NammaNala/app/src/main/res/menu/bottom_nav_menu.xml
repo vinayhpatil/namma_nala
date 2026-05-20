@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:id="@+id/nav_map"         android:title="Canal Map"    android:icon="@android:drawable/ic_dialog_map"/>
-    <item android:id="@+id/nav_report"      android:title="Report"       android:icon="@android:drawable/ic_menu_edit"/>
-    <item android:id="@+id/nav_feed"        android:title="Status Feed"  android:icon="@android:drawable/ic_menu_agenda"/>
-    <item android:id="@+id/nav_maintenance" android:title="Maintenance"  android:icon="@android:drawable/ic_menu_manage"/>
-</menu>

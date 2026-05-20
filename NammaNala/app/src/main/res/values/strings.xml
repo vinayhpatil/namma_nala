@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Namma-Nala</string>
-    <string name="nav_map">Canal Map</string>
-    <string name="nav_report">Report</string>
-    <string name="nav_feed">Status Feed</string>
-    <string name="nav_maintenance">Maintenance</string>
-</resources>
